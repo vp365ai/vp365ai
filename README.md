@@ -20,4 +20,4 @@ More controls coming soon.
 ## Links
 
 - 🌐 [vp365.ai](https://vp365.ai) — blog with deep dives and demo videos
-- 💼 [LinkedIn](https://www.linkedin.com/in/victoriapechenizka/)
+- 💼 [LinkedIn](https://www.linkedin.com/in/vp365ai/)
